@@ -1,0 +1,61 @@
+body {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  height: 100vh;            
+  margin: 0;
+  background: #121212;
+
+  
+}
+.card{
+  background: #1E1E1E ;
+  padding: 130px 50px 30px 50px;
+  border-radius: 10px;
+  border-top: 4px solid #f50863;
+  
+
+}
+.btn,.operator,.equals,.clear-btn{
+  margin: 4px;
+  border: none;
+  font-size: 26px;
+  color: #FFFFFF;
+  cursor: pointer;
+
+  
+
+}
+.btn,.operator{
+  height:60px;
+  width: 60px;
+  border-radius: 30px;
+  background: #2A2A2A;
+}
+.clear-btn{
+  background: #2A2A2A;
+  padding: 10px 12px 10px 12px;
+  border-radius: 4px;
+
+}
+
+.btn:hover{
+  background: #2A2A2A;
+}
+.operator:hover,.equals:hover{
+  opacity: 0.7;
+}
+.equals{
+  margin-left: 3px;
+  height: 60px;
+  width: 60px;
+  background: linear-gradient(to bottom, #f50863, #f32601);
+  color: #FFFFFF;
+  border-radius: 30px;
+}
+.calculation{
+  color: white;
+  font-size: 40px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
